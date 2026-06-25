@@ -1,0 +1,4 @@
+# Dipendenze effettivamente usate da main.py e dagli agenti
+python-dotenv
+azure-identity
+azure-ai-agents>=1.0.0

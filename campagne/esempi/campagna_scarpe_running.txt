@@ -1,0 +1,54 @@
+==========================================================
+ BRIEF DI CAMPAGNA — PRONTO ALLA PUBBLICAZIONE
+==========================================================
+Prodotto    : Scarpe da running leggere con suola ammortizzata
+Generato il : 2026-06-25 17:42
+Categoria   : Abbigliamento sportivo / Running
+----------------------------------------------------------
+
+1) CLIENTE TARGET (identificazione: sesso-eta')
+   -> unisex 25-34
+   Profilo: professionista urbano, corre 3-4 volte a settimana
+   prima o dopo il lavoro, segue account fitness, attento a
+   comfort, leggerezza e design.
+
+2) CAMPAGNA SOCIAL IDEALE
+   Social principale : Instagram
+   Social di supporto: TikTok, YouTube
+   Formato           : Reel verticale 15-30s + carosello prodotto
+   Metriche (reach)  : Reach, Impressioni, Engagement rate, CTR,
+                       CPM, Video views
+   Strategia         : targeting per interessi (running, fitness,
+                       wellness) su 25-34, post negli orari di picco
+                       (7-9 e 18-21), 3-4 contenuti/settimana, collab
+                       con micro-influencer runner per il reach organico.
+   KPI obiettivo     : reach unico massimo con engagement rate > 4%.
+
+3) CONTENUTO DELLA PUBBLICITA'
+   ── TITOLO ─────────────────────────────────────────────
+   Corri leggero, sentiti libero
+
+   ── TESTO ──────────────────────────────────────────────
+   Ogni passo conta. La nuova suola ammortizzata ti accompagna
+   chilometro dopo chilometro, riducendo l'impatto e regalandoti
+   una corsa fluida tra le strade della citta'. Leggere come
+   l'aria, pronte alla tua prossima uscita.
+
+   ── VISUAL (foto/video) ────────────────────────────────
+   Reel verticale: runner all'alba che attraversa il centro
+   citta', inquadrature ravvicinate sull'appoggio del piede e
+   sulla suola, luce calda, ritmo dinamico a tempo di musica.
+
+   ── DIDASCALIA ─────────────────────────────────────────
+   La citta' e' la tua pista. Pronti a partire? 🏃‍♀️🏃‍♂️ #RunLeggero
+
+   ── HASHTAG ────────────────────────────────────────────
+   #running #corsa #runningmotivation #cittarunning #fitnessitalia
+
+   ── CTA ────────────────────────────────────────────────
+   Scopri la collezione e trova il tuo passo. Link in bio.
+
+----------------------------------------------------------
+CONTENT SAFETY : ✔ APPROVATO  (prodotto_adulti: no)
+SUPERVISORE    : ✔ pipeline coerente, nessuna revisione manuale
+==========================================================

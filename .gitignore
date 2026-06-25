@@ -1,0 +1,9 @@
+# Credenziali — non committare mai le chiavi Azure
+.env
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Output generato a runtime dalla pipeline campagne
+campagne/campagne_marketing.json

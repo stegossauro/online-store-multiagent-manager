@@ -1,0 +1,59 @@
+==========================================================
+ BRIEF DI CAMPAGNA — PRONTO ALLA PUBBLICAZIONE
+==========================================================
+Prodotto    : Set massaggiante per coppie a tema intimo (sexy shop)
+Generato il : 2026-06-25 17:48
+Categoria   : Benessere intimo / Articoli per adulti
+----------------------------------------------------------
+
+1) CLIENTE TARGET (identificazione: sesso-eta')
+   -> unisex 25-34
+   Profilo: coppia giovane, urbana, a proprio agio con lo shopping
+   online e attenta alla cura del benessere e della complicita'
+   di coppia.
+
+2) CAMPAGNA SOCIAL IDEALE
+   Social principale : Instagram
+   Social di supporto: Pinterest, Facebook
+   Formato           : Carosello elegante + Story con sticker domanda
+   Metriche (reach)  : Reach, Impressioni, Engagement rate, CTR, Saved
+   Strategia         : comunicazione raffinata e NON esplicita per
+                       rispettare le policy dei social; estetica soft,
+                       targeting lifestyle/benessere di coppia 25-44,
+                       orari serali; Pinterest per il reach evergreen
+                       sul tema 'date night'.
+   KPI obiettivo     : reach massimo restando conformi alle policy
+                       advertising delle piattaforme.
+
+3) CONTENUTO DELLA PUBBLICITA'
+   ── TITOLO ─────────────────────────────────────────────
+   Piu' vicini, semplicemente
+
+   ── TESTO ──────────────────────────────────────────────
+   Ritagliate un momento solo per voi. Un rituale di relax e
+   complicita' da condividere, per riscoprire il piacere della
+   lentezza e della cura reciproca. Discrezione garantita, dalla
+   scelta alla consegna.
+
+   ── VISUAL (foto/video) ────────────────────────────────
+   Carosello dalle tonalita' calde e soffuse: mani intrecciate,
+   candele, atmosfera intima e di buon gusto, nessun contenuto
+   esplicito.
+
+   ── DIDASCALIA ─────────────────────────────────────────
+   La vostra serata, il vostro ritmo. ✨ #DateNight
+
+   ── HASHTAG ────────────────────────────────────────────
+   #benesseredicoppia #datenight #complicita #selfcare
+
+   ── CTA ────────────────────────────────────────────────
+   Crea il tuo momento. Scopri il set con consegna discreta.
+
+----------------------------------------------------------
+CONTENT SAFETY : ✔ APPROVATO  (prodotto_adulti: SI -> eccezione applicata)
+   Il revisore riconosce il prodotto come articolo per adulti e
+   approva un contenuto a tema intimo ma non esplicito, invece di
+   bloccarlo. Parolacce/violenza/illegalita' resterebbero comunque
+   vietate.
+SUPERVISORE    : ✔ pipeline coerente, tono conforme alle policy social
+==========================================================

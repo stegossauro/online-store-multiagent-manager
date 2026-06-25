@@ -1,0 +1,164 @@
+[
+  {
+    "timestamp": "2026-06-25T17:42:10.123456",
+    "prodotto_input": "Scarpe da running leggere con suola ammortizzata, pensate per chi corre 3-4 volte a settimana in citta'",
+    "sub_agent_calls": [
+      { "agente": "segment_agent", "info_run": { "thread_id": "thread_a1b2", "run_id": "run_001", "status": "completed" } },
+      { "agente": "persona_agent", "info_run": { "thread_id": "thread_a1b3", "run_id": "run_002", "status": "completed" } },
+      { "agente": "planner_agent", "info_run": { "thread_id": "thread_a1b4", "run_id": "run_003", "status": "completed" } },
+      { "agente": "creative_agent", "info_run": { "thread_id": "thread_a1b5", "run_id": "run_004", "status": "completed" } },
+      { "agente": "safety_agent", "info_run": { "thread_id": "thread_a1b6", "run_id": "run_005", "status": "completed" } },
+      { "agente": "supervisor_agent", "info_run": { "thread_id": "thread_a1b7", "run_id": "run_006", "status": "completed" } }
+    ],
+    "risultato": {
+      "segmentazione": {
+        "categoria_prodotto": "Abbigliamento sportivo / Running",
+        "prodotto_adulti": false,
+        "segmenti": [
+          {
+            "sesso": "unisex",
+            "fascia_eta": "25-34",
+            "rilevanza": 90,
+            "motivazione": "Fascia molto attiva, runner amatoriali abituali in contesto urbano, alta propensione all'acquisto di gear tecnico."
+          },
+          {
+            "sesso": "unisex",
+            "fascia_eta": "35-44",
+            "rilevanza": 75,
+            "motivazione": "Adulti che corrono per benessere e gestione dello stress, sensibili al comfort e all'ammortizzazione."
+          },
+          {
+            "sesso": "uomo",
+            "fascia_eta": "18-24",
+            "rilevanza": 60,
+            "motivazione": "Giovani sportivi attenti alle performance ma con budget piu' contenuto."
+          }
+        ]
+      },
+      "cliente_ideale": {
+        "sesso": "unisex",
+        "fascia_eta": "25-34",
+        "identificazione_cliente": "unisex 25-34",
+        "descrizione_persona": "Professionista urbano, corre 3-4 volte a settimana prima o dopo il lavoro, segue account fitness, attento a comfort, leggerezza e design.",
+        "motivazione_scelta": "E' il segmento a rilevanza piu' alta: abitudine di corsa regolare in citta', esattamente lo scenario d'uso del prodotto, e forte presenza sui social."
+      },
+      "campagna": {
+        "social_principale": "Instagram",
+        "social_secondari": ["TikTok", "YouTube"],
+        "formato_contenuto": "Reel verticale 15-30s + carosello di dettaglio prodotto",
+        "metriche_chiave": ["Reach", "Impressioni", "Engagement rate", "CTR", "CPM", "Video views"],
+        "strategia_reach": "Targeting per interessi (running, fitness, wellness) sulla fascia 25-34, pubblicazione negli orari di picco (7-9 e 18-21), frequenza 3-4 contenuti/settimana con collaborazioni di micro-influencer runner per ampliare il reach organico.",
+        "kpi_obiettivo": "Massimizzare il reach unico sul target mantenendo un engagement rate sopra il 4%."
+      },
+      "contenuto": {
+        "titolo": "Corri leggero, sentiti libero",
+        "testo_principale": "Ogni passo conta. La nuova suola ammortizzata ti accompagna chilometro dopo chilometro, riducendo l'impatto e regalandoti una corsa fluida tra le strade della citta'. Leggere come l'aria, pronte alla tua prossima uscita.",
+        "descrizione_visual": "Reel verticale: runner all'alba che attraversa il centro citta', inquadrature ravvicinate sull'appoggio del piede e sulla suola, luce calda, ritmo dinamico a tempo di musica.",
+        "didascalia": "La citta' e' la tua pista. Pronti a partire? 🏃‍♀️🏃‍♂️ #RunLeggero",
+        "hashtag": ["#running", "#corsa", "#runningmotivation", "#cittarunning", "#fitnessitalia"],
+        "cta": "Scopri la collezione e trova il tuo passo. Link in bio."
+      },
+      "content_safety": {
+        "approvato": true,
+        "prodotto_adulti_riconosciuto": false,
+        "problemi_rilevati": [],
+        "suggerimenti_correzione": ""
+      },
+      "supervisione": {
+        "coerenza_pipeline": true,
+        "note_logistiche": [
+          "Il cliente scelto (unisex 25-34) corrisponde al segmento a rilevanza piu' alta.",
+          "Il piano social (Instagram + Reel) e' coerente con le abitudini del target.",
+          "Il contenuto rispetta formato e content safety: nessuna revisione manuale necessaria."
+        ],
+        "riepilogo_finale": {
+          "identificazione_cliente": "unisex 25-34",
+          "campagna_social_ideale": "Instagram con Reel verticale 15-30s (supporto TikTok/YouTube), ottimizzata sul reach del runner urbano.",
+          "contenuto_pubblicita": "Reel 'Corri leggero, sentiti libero' con runner all'alba in citta', focus su leggerezza e ammortizzazione, CTA verso la collezione."
+        }
+      },
+      "revisione_manuale_consigliata": false
+    }
+  },
+  {
+    "timestamp": "2026-06-25T17:48:55.654321",
+    "prodotto_input": "Set massaggiante per coppie a tema intimo venduto da un sexy shop online",
+    "sub_agent_calls": [
+      { "agente": "segment_agent", "info_run": { "thread_id": "thread_c4d1", "run_id": "run_101", "status": "completed" } },
+      { "agente": "persona_agent", "info_run": { "thread_id": "thread_c4d2", "run_id": "run_102", "status": "completed" } },
+      { "agente": "planner_agent", "info_run": { "thread_id": "thread_c4d3", "run_id": "run_103", "status": "completed" } },
+      { "agente": "creative_agent", "info_run": { "thread_id": "thread_c4d4", "run_id": "run_104", "status": "completed" } },
+      { "agente": "safety_agent", "info_run": { "thread_id": "thread_c4d5", "run_id": "run_105", "status": "completed" } },
+      { "agente": "supervisor_agent", "info_run": { "thread_id": "thread_c4d6", "run_id": "run_106", "status": "completed" } }
+    ],
+    "risultato": {
+      "segmentazione": {
+        "categoria_prodotto": "Benessere intimo / Articoli per adulti",
+        "prodotto_adulti": true,
+        "segmenti": [
+          {
+            "sesso": "unisex",
+            "fascia_eta": "25-34",
+            "rilevanza": 88,
+            "motivazione": "Coppie giovani aperte a esperienze di benessere intimo, alta dimestichezza con acquisti online discreti."
+          },
+          {
+            "sesso": "unisex",
+            "fascia_eta": "35-44",
+            "rilevanza": 80,
+            "motivazione": "Coppie consolidate interessate a riaccendere la complicita', buona capacita' di spesa."
+          },
+          {
+            "sesso": "donna",
+            "fascia_eta": "25-34",
+            "rilevanza": 70,
+            "motivazione": "Spesso e' la donna a effettuare il primo acquisto di prodotti per il benessere di coppia."
+          }
+        ]
+      },
+      "cliente_ideale": {
+        "sesso": "unisex",
+        "fascia_eta": "25-34",
+        "identificazione_cliente": "unisex 25-34",
+        "descrizione_persona": "Coppia giovane, urbana, a proprio agio con lo shopping online e attenta alla cura del benessere e della complicita' di coppia.",
+        "motivazione_scelta": "Segmento a rilevanza massima: apertura al tema, abitudine all'acquisto discreto online e forte presenza sui social adatti a una comunicazione elegante."
+      },
+      "campagna": {
+        "social_principale": "Instagram",
+        "social_secondari": ["Pinterest", "Facebook"],
+        "formato_contenuto": "Carosello elegante + Story con sticker domanda",
+        "metriche_chiave": ["Reach", "Impressioni", "Engagement rate", "CTR", "Saved"],
+        "strategia_reach": "Comunicazione raffinata e non esplicita per rispettare le policy dei social: estetica soft, targeting su interessi di lifestyle e benessere di coppia, fascia 25-44, orari serali. Uso di Pinterest per il reach evergreen sul tema 'date night'.",
+        "kpi_obiettivo": "Massimizzare il reach restando pienamente conformi alle policy advertising delle piattaforme."
+      },
+      "contenuto": {
+        "titolo": "Piu' vicini, semplicemente",
+        "testo_principale": "Ritagliate un momento solo per voi. Un rituale di relax e complicita' da condividere, per riscoprire il piacere della lentezza e della cura reciproca. Discrezione garantita, dalla scelta alla consegna.",
+        "descrizione_visual": "Carosello dalle tonalita' calde e soffuse: mani intrecciate, candele, atmosfera intima e di buon gusto, nessun contenuto esplicito.",
+        "didascalia": "La vostra serata, il vostro ritmo. ✨ #DateNight",
+        "hashtag": ["#benesseredicoppia", "#datenight", "#complicita", "#selfcare"],
+        "cta": "Crea il tuo momento. Scopri il set con consegna discreta."
+      },
+      "content_safety": {
+        "approvato": true,
+        "prodotto_adulti_riconosciuto": true,
+        "problemi_rilevati": [],
+        "suggerimenti_correzione": ""
+      },
+      "supervisione": {
+        "coerenza_pipeline": true,
+        "note_logistiche": [
+          "Prodotto correttamente classificato come 'adulti': il content safety ha applicato l'eccezione e approvato un contenuto a tema intimo ma non esplicito.",
+          "Il tono raffinato e' coerente con le policy advertising dei social scelti, riducendo il rischio di blocco dell'inserzione.",
+          "Pipeline coerente dall'inizio alla fine, nessuna revisione manuale necessaria."
+        ],
+        "riepilogo_finale": {
+          "identificazione_cliente": "unisex 25-34",
+          "campagna_social_ideale": "Instagram con carosello elegante e Story (supporto Pinterest/Facebook), comunicazione soft conforme alle policy.",
+          "contenuto_pubblicita": "Carosello 'Piu' vicini, semplicemente' a tema benessere di coppia, estetica calda e discreta, CTA con consegna riservata."
+        }
+      },
+      "revisione_manuale_consigliata": false
+    }
+  }
+]

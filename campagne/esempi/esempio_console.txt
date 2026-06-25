@@ -1,0 +1,57 @@
+$ cd campagne
+$ python3 marketing_agents.py
+
+Inserisci la descrizione del prodotto: (QUIT per uscire) Scarpe da running leggere con suola ammortizzata, pensate per chi corre 3-4 volte a settimana in citta'
+[1/6] segment_agent     -> status: completed
+[2/6] persona_agent     -> status: completed
+[3/6] planner_agent     -> status: completed
+[4/6] creative_agent    -> status: completed
+[5/6] safety_agent      -> status: completed
+[6/6] supervisor_agent  -> status: completed
+
+============================================================
+👤 IDENTIFICAZIONE CLIENTE : unisex 25-34
+📣 CAMPAGNA SOCIAL IDEALE  : Instagram (Reel verticale 15-30s + carosello di dettaglio prodotto)
+   social di supporto      : TikTok, YouTube
+   metriche per il reach   : Reach, Impressioni, Engagement rate, CTR, CPM, Video views
+📝 CONTENUTO DELLA PUBBLICITA':
+   Titolo     : Corri leggero, sentiti libero
+   Testo      : Ogni passo conta. La nuova suola ammortizzata ti accompagna chilometro dopo chilometro, riducendo l'impatto e regalandoti una corsa fluida tra le strade della citta'. Leggere come l'aria, pronte alla tua prossima uscita.
+   Visual     : Reel verticale: runner all'alba che attraversa il centro citta', inquadrature ravvicinate sull'appoggio del piede e sulla suola, luce calda, ritmo dinamico a tempo di musica.
+   Didascalia : La citta' e' la tua pista. Pronti a partire? 🏃‍♀️🏃‍♂️ #RunLeggero
+   Hashtag    : #running #corsa #runningmotivation #cittarunning #fitnessitalia
+   CTA        : Scopri la collezione e trova il tuo passo. Link in bio.
+------------------------------------------------------------
+🧭 SUPERVISORE: Reel 'Corri leggero, sentiti libero' con runner all'alba in citta', focus su leggerezza e ammortizzazione, CTA verso la collezione.
+============================================================
+
+✓ Salvato in /Users/.../campagne/campagne_marketing.json
+
+Inserisci la descrizione del prodotto: (QUIT per uscire) Set massaggiante per coppie a tema intimo venduto da un sexy shop online
+[1/6] segment_agent     -> status: completed
+[2/6] persona_agent     -> status: completed
+[3/6] planner_agent     -> status: completed
+[4/6] creative_agent    -> status: completed
+[5/6] safety_agent      -> status: completed
+[6/6] supervisor_agent  -> status: completed
+
+============================================================
+👤 IDENTIFICAZIONE CLIENTE : unisex 25-34
+📣 CAMPAGNA SOCIAL IDEALE  : Instagram (Carosello elegante + Story con sticker domanda)
+   social di supporto      : Pinterest, Facebook
+   metriche per il reach   : Reach, Impressioni, Engagement rate, CTR, Saved
+📝 CONTENUTO DELLA PUBBLICITA':
+   Titolo     : Piu' vicini, semplicemente
+   Testo      : Ritagliate un momento solo per voi. Un rituale di relax e complicita' da condividere, per riscoprire il piacere della lentezza e della cura reciproca. Discrezione garantita, dalla scelta alla consegna.
+   Visual     : Carosello dalle tonalita' calde e soffuse: mani intrecciate, candele, atmosfera intima e di buon gusto, nessun contenuto esplicito.
+   Didascalia : La vostra serata, il vostro ritmo. ✨ #DateNight
+   Hashtag    : #benesseredicoppia #datenight #complicita #selfcare
+   CTA        : Crea il tuo momento. Scopri il set con consegna discreta.
+------------------------------------------------------------
+🧭 SUPERVISORE: Carosello 'Piu' vicini, semplicemente' a tema benessere di coppia, estetica calda e discreta, CTA con consegna riservata.
+============================================================
+
+✓ Salvato in /Users/.../campagne/campagne_marketing.json
+
+Inserisci la descrizione del prodotto: (QUIT per uscire) QUIT
+Agenti eliminati.
